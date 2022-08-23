@@ -1,0 +1,3 @@
+Welcome to the natseal wiki!
+
+Natseal is a National Geographic clone that focuses on mainly seals and other members of the pinniped family (walruses and sea lions).  We aim to educate and bring about awareness to their biology, and find opportunities to explore their habitats.
