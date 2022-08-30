@@ -7,3 +7,9 @@ NatSeal is a National Geographic clone that focuses on mainly seals and other me
 
 ## [Database Schema and Backend Routes](./Database-Schema-and-Backend-Routes)
 - PostgreSQL Database Schema and Backend Routes
+
+## [MVP Feature List](./MVP-Feature-List)
+- List of features for each MVP
+
+## [User Stories](./User-Stories)
+- List of user stories for each feature
