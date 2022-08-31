@@ -1,5 +1,5 @@
 # Database Schema
-![DB Schema](https://i.imgur.com/uxk6myx.png)
+![DB Schema](https://i.imgur.com/WxxKq68.png)
 
 # Backend Routes
 
